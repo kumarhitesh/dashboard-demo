@@ -1,0 +1,136 @@
+{
+  "navigation": ["Live Match", "Scorecard", "Commentary", "Players", "My Matches"],
+  "user": {
+    "name": "Jane Doe",
+    "avatar": "/images/figma/image-14.png"
+  },
+  "featuredMatch": {
+    "home": { "name": "Barcelona", "short": "Barcelona", "logo": "/images/figma/image-10.png", "color": "#f71919" },
+    "away": { "name": "Real Madrid", "short": "Real Madrid", "logo": "/images/figma/image-11.png", "color": "#f2b400" },
+    "score": "1 : 2",
+    "minute": "49:30",
+    "league": "Premier League",
+    "time": "5:00 PM",
+    "location": "Spain",
+    "image": "/images/figma/player.png",
+    "promoTitle": "Up To $50",
+    "promoSubtitle": "Free Matched",
+    "cta": "Join Now"
+  },
+  "liveScores": [
+    {
+      "home": { "name": "Chelsea", "short": "Chelsea", "logo": "/images/figma/image-3.png", "color": "#2451a6" },
+      "away": { "name": "Leicester C", "short": "Leicester C", "logo": "/images/figma/image-2.png", "color": "#1259d8" },
+      "score": "1 : 2",
+      "minute": "49:30",
+      "league": "Premier League"
+    },
+    {
+      "home": { "name": "Barcelona", "short": "Barcelona", "logo": "/images/figma/image-10.png", "color": "#f71919" },
+      "away": { "name": "Real Madrid", "short": "Real Madrid", "logo": "/images/figma/image-11.png", "color": "#f2b400" },
+      "score": "2 : 1",
+      "minute": "61:14",
+      "league": "La Liga"
+    },
+    {
+      "home": { "name": "Liverpool", "short": "Liverpool", "logo": "/images/figma/image-15.png", "color": "#d51a2a" },
+      "away": { "name": "Man United", "short": "Man United", "logo": "/images/figma/image-16.png", "color": "#d51a2a" },
+      "score": "0 : 0",
+      "minute": "22:08",
+      "league": "Premier League"
+    }
+  ],
+  "trendingScores": [
+    {
+      "home": { "name": "Chelsea", "short": "Chelsea", "logo": "/images/figma/image-3.png", "color": "#2451a6" },
+      "away": { "name": "Leicester C", "short": "Leicester C", "logo": "/images/figma/image-2.png", "color": "#1259d8" },
+      "score": "1 : 2",
+      "minute": "49:30",
+      "league": "Premier League"
+    },
+    {
+      "home": { "name": "Titans", "short": "Titans", "logo": "/images/figma/image-7.png", "color": "#153d82" },
+      "away": { "name": "Buccaneers", "short": "Buccaneers", "logo": "/images/figma/image-6.png", "color": "#111827" },
+      "score": "3 : 3",
+      "minute": "74:02",
+      "league": "League Cup"
+    },
+    {
+      "home": { "name": "France", "short": "France", "logo": "/images/figma/image-9.png", "color": "#153d82" },
+      "away": { "name": "Spain", "short": "Spain", "logo": "/images/figma/image-13.png", "color": "#f2b400" },
+      "score": "0 : 1",
+      "minute": "35:40",
+      "league": "International"
+    }
+  ],
+  "leagueTables": [
+    {
+      "name": "Premier League",
+      "country": "England",
+      "flag": "/images/figma/image-12.png",
+      "rows": [
+        { "team": "Liverpool", "logo": "/images/figma/image-15.png", "d": 6, "l": 2, "ga": 21, "gd": 16, "pts": 33 },
+        { "team": "Man United", "logo": "/images/figma/image-16.png", "d": 3, "l": 3, "ga": 24, "gd": 9, "pts": 33 },
+        { "team": "Leicester City", "logo": "/images/figma/image-2.png", "d": 2, "l": 5, "ga": 21, "gd": 10, "pts": 32 },
+        { "team": "Villarreal", "logo": "/images/figma/image-17.png", "d": 8, "l": 2, "ga": 10, "gd": 16, "pts": 32 },
+        { "team": "Villarreal", "logo": "/images/figma/image-17.png", "d": 8, "l": 2, "ga": 10, "gd": 16, "pts": 32 }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "country": "Spain",
+      "flag": "/images/figma/image-13.png",
+      "rows": [
+        { "team": "Liverpool", "logo": "/images/figma/image-15.png", "d": 6, "l": 2, "ga": 21, "gd": 16, "pts": 33 },
+        { "team": "Man United", "logo": "/images/figma/image-16.png", "d": 3, "l": 3, "ga": 24, "gd": 9, "pts": 33 },
+        { "team": "Leicester City", "logo": "/images/figma/image-2.png", "d": 2, "l": 5, "ga": 21, "gd": 10, "pts": 32 },
+        { "team": "Villarreal", "logo": "/images/figma/image-17.png", "d": 8, "l": 2, "ga": 10, "gd": 16, "pts": 32 },
+        { "team": "Villarreal", "logo": "/images/figma/image-17.png", "d": 8, "l": 2, "ga": 10, "gd": 16, "pts": 32 }
+      ]
+    }
+  ],
+  "latestMatches": [
+    {
+      "home": { "name": "Barcelona", "logo": "/images/figma/image-10.png", "color": "#f71919" },
+      "away": { "name": "Real Madrid", "logo": "/images/figma/image-11.png", "color": "#f2b400" },
+      "time": "5:00 PM",
+      "location": "Spain",
+      "favorite": true,
+      "highlight": true
+    },
+    {
+      "home": { "name": "NY Yorks", "logo": "/images/figma/image-7.png", "color": "#153d82" },
+      "away": { "name": "NY Yorks", "logo": "/images/figma/image-6.png", "color": "#111827" },
+      "time": "5:00 PM",
+      "location": "London",
+      "favorite": true
+    },
+    {
+      "home": { "name": "NY Yorks", "logo": "/images/figma/image-8.png", "color": "#153d82" },
+      "away": { "name": "NY Yorks", "logo": "/images/figma/image-9.png", "color": "#111827" },
+      "time": "5:00 PM",
+      "location": "London",
+      "favorite": true
+    },
+    {
+      "home": { "name": "NY Yorks", "logo": "/images/figma/image-10.png", "color": "#d51a2a" },
+      "away": { "name": "NY Yorks", "logo": "/images/figma/image-11.png", "color": "#f97316" },
+      "time": "5:00 PM",
+      "location": "London",
+      "favorite": true
+    },
+    {
+      "home": { "name": "NY Yorks", "logo": "/images/figma/image-10.png", "color": "#d51a2a" },
+      "away": { "name": "NY Yorks", "logo": "/images/figma/image-11.png", "color": "#f97316" },
+      "time": "5:00 PM",
+      "location": "London",
+      "favorite": true
+    }
+  ],
+  "filters": {
+    "sport": "Football",
+    "region": "Anywhere",
+    "sports": ["Football", "Tennis", "Cricket", "Basketball"],
+    "regions": ["Anywhere", "Spain", "London", "England"]
+  }
+}
